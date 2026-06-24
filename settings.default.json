@@ -1,0 +1,41 @@
+{
+  "version": 8,
+  "symbols": [
+    { "symbol": "BTC", "provider": "binance", "type": "crypto", "externalId": "BTCUSDT" },
+    { "symbol": "ETH", "provider": "binance", "type": "crypto", "externalId": "ETHUSDT" },
+    { "symbol": "ROA", "provider": "bithumb", "type": "crypto", "externalId": "ROA_KRW" },
+    { "symbol": "NASDAQ", "provider": "yahoo", "type": "index", "externalId": "NQ=F" },
+    { "symbol": "GOLD", "provider": "yahoo", "type": "forex", "externalId": "GC=F" },
+    { "symbol": "USDT/KRW", "provider": "bithumb", "type": "forex", "externalId": "USDT_KRW" },
+    { "symbol": "SpaceX", "provider": "yahoo", "type": "stock", "externalId": "SPCX" }
+  ],
+  "refreshIntervalMs": 30000,
+  "telegram": {
+    "enabled": true,
+    "botToken": "",
+    "chatId": ""
+  },
+  "priceAlerts": [
+    {
+      "symbol": "ROA",
+      "changePercentThresholds": [4, 7, 10],
+      "enabled": true
+    }
+  ],
+  "display": {
+    "panelWidth": 200,
+    "fontSize": 12,
+    "layout": "vertical",
+    "opacity": 0.5,
+    "clickThrough": false,
+    "panelX": null,
+    "panelY": null
+  },
+  "notifications": {
+    "windowsToast": true
+  },
+  "alerts": {
+    "cooldownMinutes": 30
+  }
+}
+

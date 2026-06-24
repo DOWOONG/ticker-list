@@ -1,0 +1,2 @@
+export const VOLATILE_THRESHOLD_PERCENT = 3;
+export const PRICE_FLASH_DURATION_MS = 450;
